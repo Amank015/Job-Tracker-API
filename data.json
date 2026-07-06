@@ -1,0 +1,25 @@
+{
+  "applications": [
+    {
+      "id": 1,
+      "company": "Google",
+      "role": "SWE",
+      "status": "applied",
+      "appliedDate": "2026-06-01"
+    },
+    {
+      "id": 2,
+      "company": "Atlassian",
+      "role": "Frontend Developer",
+      "status": "applied",
+      "appliedDate": "2026-06-29"
+    },
+    {
+      "id": 3,
+      "company": "Zepto",
+      "role": "Backend Developer",
+      "status": "applied",
+      "appliedDate": "2026-06-29"
+    }
+  ]
+}
